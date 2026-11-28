@@ -31,4 +31,4 @@ Senior Infrastructure & Reliability Engineer based in Japan, focused on resilien
 
 ---
 
-**Elsewhere:** [stuurman.com/blog/](https://www.stuurman.com/blog/) · [/now/](https://www.stuurman.com/now/) · [/colophon/](https://www.stuurman.com/colophon/) · [GitLab](https://gitlab.com/edstuurman) · [DEV.to](https://dev.to/edstuurman) · [Bluesky](https://bsky.app/profile/edstuurman.bsky.social) · [Mastodon](https://mastodon.social/@edstuurman)
+**Elsewhere:** [stuurman.com/blog/](https://www.stuurman.com/blog/) · [/now/](https://www.stuurman.com/now/) · [/colophon/](https://www.stuurman.com/colophon/) · [GitHub](https://github.com/edstuurman) · [GitLab](https://gitlab.com/edstuurman) · [DEV.to](https://dev.to/edstuurman) · [Bluesky](https://bsky.app/profile/edstuurman.bsky.social) · [Mastodon](https://mastodon.social/@edstuurman)
