@@ -15,6 +15,7 @@ Senior Infrastructure & Reliability Engineer based in Japan, focused on resilien
 | [`remark-carousel`](https://github.com/edstuurman/remark-carousel) | [npm](https://www.npmjs.com/package/remark-carousel) | Zero-dependency Remark plugin converting fenced `carousel` blocks into filterable galleries with filmstrip thumbnails and fullscreen lightbox. |
 | [`astro-sitemap-images`](https://github.com/edstuurman/astro-sitemap-images) | [GitLab](https://gitlab.com/edstuurman/astro-sitemap-images) | Zero-dependency Astro integration enriching XML sitemaps with Google `<image:image>` metadata, git-backed `<lastmod>`, and `sitemap.xml` aliasing. |
 | [`astro-og-satori`](https://github.com/edstuurman/astro-og-satori) | [npm](https://www.npmjs.com/package/astro-og-satori) | Static 1200×630 Open Graph card generator and Astro integration powered by Satori, Resvg, Sharp, and content-addressed disk caching. |
+| [`astro-justified-gallery`](https://github.com/edstuurman/astro-justified-gallery) | [GitLab](https://gitlab.com/edstuurman/astro-justified-gallery) | Zero-CLS build-time justified photo gallery grid, accessible lightbox controller, and deduplicated responsive WebP image ladder for Astro. |
 
 ### AWS Infrastructure & CI/CD
 
