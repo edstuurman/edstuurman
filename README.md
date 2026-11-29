@@ -12,6 +12,9 @@ Senior Infrastructure & Reliability Engineer based in Japan, focused on resilien
 | [`rehype-mermaid-a11y`](https://github.com/edstuurman/rehype-mermaid-a11y) | [npm](https://www.npmjs.com/package/rehype-mermaid-a11y) | Rehype plugin and zero-dependency zoom lightbox fixing Mermaid ARIA roles and flowchart clipping. |
 | [`rehype-tech-tooltips`](https://github.com/edstuurman/rehype-tech-tooltips) | [npm](https://www.npmjs.com/package/rehype-tech-tooltips) | Build-time `<abbr>` and acronym enrichment plugin with zero-runtime dictionary bytes. |
 | [`remark-youtube-facade`](https://github.com/edstuurman/remark-youtube-facade) | [npm](https://www.npmjs.com/package/remark-youtube-facade) | Privacy-first click-to-load YouTube facade with build-time cached thumbnails and optional Astro integration. |
+| [`remark-carousel`](https://github.com/edstuurman/remark-carousel) | [GitLab](https://gitlab.com/edstuurman/remark-carousel) | Zero-dependency Remark plugin converting fenced `carousel` blocks into filterable galleries with filmstrip thumbnails and fullscreen lightbox. |
+| [`astro-sitemap-images`](https://github.com/edstuurman/astro-sitemap-images) | [GitLab](https://gitlab.com/edstuurman/astro-sitemap-images) | Zero-dependency Astro integration enriching XML sitemaps with Google `<image:image>` metadata, git-backed `<lastmod>`, and `sitemap.xml` aliasing. |
+| [`astro-og-satori`](https://github.com/edstuurman/astro-og-satori) | [GitLab](https://gitlab.com/edstuurman/astro-og-satori) | Static 1200×630 Open Graph card generator and Astro integration powered by Satori, Resvg, Sharp, and content-addressed disk caching. |
 
 ### AWS Infrastructure & CI/CD
 
@@ -28,6 +31,9 @@ Senior Infrastructure & Reliability Engineer based in Japan, focused on resilien
 | [`send-webmentions`](https://github.com/edstuurman/send-webmentions) | [npm](https://www.npmjs.com/package/send-webmentions) | W3C Webmention endpoint discovery and sender CLI with SSRF protection for static sites. |
 | [`gsc-index-check`](https://github.com/edstuurman/gsc-index-check) | [npm](https://www.npmjs.com/package/gsc-index-check) | Pure `node:crypto` Google Search Console URL Inspection & Sitemap submission CLI for CI/CD. |
 | [`posse-syndicate`](https://github.com/edstuurman/posse-syndicate) | [npm](https://www.npmjs.com/package/posse-syndicate) | Idempotent Markdown POSSE syndication CLI for DEV.to, Bluesky AT Protocol, and Mastodon. |
+| [`static-seo-audit`](https://github.com/edstuurman/static-seo-audit) | [GitLab CI/CD Catalog](https://gitlab.com/explore/catalog/edstuurman/static-seo-audit) | Post-build static HTML SEO gate checking heading hierarchy, canonical/meta/OG tags, `<img alt>`, and JSON-LD Schema.org graphs (CLI, GitHub Action & GitLab Component). |
+| [`llms-txt-verify`](https://github.com/edstuurman/llms-txt-verify) | [GitLab CI/CD Catalog](https://gitlab.com/explore/catalog/edstuurman/llms-txt-verify) | `llmstxt.org` specification linter, CJK-aware token budget verifier, and local/remote link checker (CLI, GitHub Action & GitLab Component). |
+| [`post-deploy-ping`](https://github.com/edstuurman/post-deploy-ping) | [GitLab CI/CD Catalog](https://gitlab.com/explore/catalog/edstuurman/post-deploy-ping) | Unified IndexNow batch dispatcher and Internet Archive Wayback Machine snapshotter reading sitemaps (CLI, GitHub Action & GitLab Component). |
 
 ---
 
