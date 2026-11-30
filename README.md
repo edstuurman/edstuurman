@@ -1,4 +1,4 @@
-# Ed Stuurman
+# Ed Stuurman (エドワード・スターマン)
 
 Senior Infrastructure & Reliability Engineer based in Japan, focused on resilient AWS and Terraform multi-region architecture, Linux/Proxmox homelabbing, and zero-dependency static web tooling. I write and build across [stuurman.com](https://www.stuurman.com), [home-lab.net](https://www.home-lab.net), and [alwaysroute.com](https://www.alwaysroute.com).
 
