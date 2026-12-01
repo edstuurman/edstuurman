@@ -21,7 +21,7 @@ Senior Infrastructure & Reliability Engineer based in Japan, focused on resilien
 
 | Project | Distribution | Description |
 | :--- | :--- | :--- |
-| [`terraform-aws-mrap-static-site`](https://github.com/edstuurman/terraform-aws-mrap-static-site) | [Terraform Registry](https://registry.terraform.io/modules/edstuurman/mrap-static-site/aws/latest) | Active-active multi-region S3 + MRAP + CloudFront SigV4a OAC Terraform module across up to 17 AWS regions. |
+| [`terraform-aws-mrap-static-site`](https://github.com/edstuurman/terraform-aws-mrap-static-site) | [Terraform Registry](https://registry.terraform.io/modules/edstuurman/mrap-static-site/aws/latest) · [OpenTofu Registry](https://search.opentofu.org/module/edstuurman/mrap-static-site/aws/latest) | Active-active multi-region S3 + MRAP + CloudFront SigV4a OAC Terraform & OpenTofu module across up to 17 AWS regions. |
 | [`terraform-aws-s3-contact-form`](https://github.com/edstuurman/terraform-aws-s3-contact-form) | — | Zero-port contact pipeline (CloudFront OAC + Node.js 22 Lambda + WebCrypto PoW + S3 `.eml` drop) retiring third-party form SaaS. |
 | [`s3-cloudfront-etag-deploy`](https://github.com/edstuurman/s3-cloudfront-etag-deploy) | [GitHub Marketplace](https://github.com/marketplace/actions/s3-cloudfront-etag-deploy) · [GitLab CI/CD Catalog](https://gitlab.com/explore/catalog/edstuurman/s3-cloudfront-etag-deploy) | Zero-dependency Bash ETag-delta S3 uploader with 4-tier caching and smart CloudFront invalidation (GitHub Action & GitLab CI/CD Component). |
 
